@@ -1,4 +1,5 @@
-### **Meeting Minutes 25 Jan 1300**
+### **1/25 1300h**
+**meeting minutes**
 1. discussion made on the presentation for the pitch deck
 > * 3 slides: user story, discussion of functionality, statistics to back up the use case
 > * discussion of sensors to use: Oximeter, ECG, EEG
