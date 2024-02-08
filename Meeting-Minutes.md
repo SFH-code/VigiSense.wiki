@@ -11,7 +11,7 @@
 4. Monday for pitch rehearsal, work on flow and points on slides
 5. A general script will be written for what is to be said exactly, and the flow will then be changed
 
-### **1 Feb 1300h**
+### **1 Feb 3024 1300h**
 
 
-### **8 Feb 1300h**
+### **8 Feb 2024 1300h**
