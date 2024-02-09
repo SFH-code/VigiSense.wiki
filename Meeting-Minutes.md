@@ -12,6 +12,20 @@
 5. A general script will be written for what is to be said exactly, and the flow will then be changed
 
 ### **1 Feb 3024 1300h**
+**meeting minutes**
+1. Clarify how sensor data will need to be analyzed and reduced to two types
+>* value based minimal context: evaluated based on only the current value e.g. blood oxygen if below healthy measurement threshold will always indicate issue regardless of the trend beforehand.
+>* trend based high context: evaluated based on trends such as the general shape of the wave and other info that requires evaluation over an extended periods e.g. ecg must be evaluated based on the shape of the brain wave to come to a conclusion.#
+2. Determine work divisions:
+>* Sensor and medical data collection: To determine what types of sensor is most effective and how the signal should be interpreted
+>* Physical hardware and wiring: Handling physical design connecting sensors, input and output devices to the raspberry pi.
+>*Software Design: developing the code to interpret the signals from the sensors and sending signals to the output devices
+3. Discuss how we evaluate data
+>* sensor data will be measured and output placed in one of several regions to determine a symptom such as high low or normal blood oxygen
+>* groups of symptoms will be cross referenced against a table to find a correlating diagnosis
+>* final diagnosis will be used to determine the systems response
+4. brought up wether regions for determining symptoms should be based on sensor and thus shared for all users or be based on a user profile to make them specific to the individual
+5. Idea of rerecording the presentation to upload to social media discussed and decided to be a good idea but no time arranged.
 
 
 ### **8 Feb 2024 1300h**
