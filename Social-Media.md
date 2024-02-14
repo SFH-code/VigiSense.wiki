@@ -24,6 +24,20 @@
 * Calendar: Plan posts in advance using a social media scheduling tool or spreadsheet.
 * Flexibility: Allow space for timely updates and participation in relevant LinkedIn conversations.
 
+## Activity Tracker
+
+### Project Introduction (1/29/2024)
+* Initiate the page.
+
+### Pitch (1/31/2024)
+* Demonstrate commitment through public appearance.
+
+### Industry based post 1 (2/8/2024)
+* Engage community through a relevant question.
+
+### Industry based post 2  (2/13/2024)
+* Begin establishing credibility through organizing industry knowledge.
+
 # Social Media Progress and Posts - Instagram
 
 ## Purpose
