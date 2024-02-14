@@ -1,3 +1,7 @@
+Here is a list of our main social media channels!
+1. Instagram : @VigiSense1
+2. LinkedIn :  https://www.linkedin.com/company/101812329/
+
 # Social Media Progress and Posts - LinkedIn
 
 ## Purpose
