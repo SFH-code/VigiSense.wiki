@@ -78,3 +78,13 @@ Here is a list of our main social media channels!
 * Stories: Post milestones for greater visibility.
 * Calendar: Plan content in advance using a scheduling tool or spreadsheet.
 
+## Activity Tracker
+### Page initiation (01/28/2024)
+* Officially introduce the page
+
+### Industry based post 1 (02/07/2024)
+* Engage community through sharing an informative reel.
+
+### Industry based post 2 (02/12/2024)
+* Begin establishing credibility through organizing industry knowledge.
+
