@@ -24,3 +24,39 @@
 * Calendar: Plan posts in advance using a social media scheduling tool or spreadsheet.
 * Flexibility: Allow space for timely updates and participation in relevant LinkedIn conversations.
 
+# Social Media Progress and Posts - Instagram
+
+## Purpose
+
+* This page outlines our strategy for Instagram,  where we'll showcase our project's progress, cultivate a community, and appeal to a relevant audience.
+
+## Objectives
+
+* Increase brand awareness within our target audience.
+* Humanize our project by showcasing progress and the team behind it.
+* Generate interest and drive traffic to our website/project pages.
+* Foster a sense of community around the project.
+
+## Key Performance Indicators (KPIs)
+
+* Follower growth: Track the increase in followers over time.
+* Engagement rate: Measure interactions (likes, comments, saves) per post.
+* Reach: Number of people who view our content.
+* Website traffic from Instagram: Visitors directed to our website/project pages from Instagram.
+* Story views: Assess the reach and popularity of our Instagram Stories.
+
+## Content Strategy
+
+* High-quality visuals: Captivating images, videos, and visually appealing graphics.
+* Behind-the-scenes: Share project progress, milestones, and insights into the team.
+* User-Generated Content: Feature content from collaborators or enthusiasts (with permission).
+* Instagram Stories: Regular, authentic updates.
+* Reels: Consider short, engaging videos aligned with trends or related to the project.
+* Hashtags: A blend of project-specific, industry, and trending hashtags.
+
+## Posting Schedule
+
+* Posts: Aim for 1 post per week. Experiment with posting times to find optimal engagement.
+* Stories: Post milestones for greater visibility.
+* Calendar: Plan content in advance using a scheduling tool or spreadsheet.
+
