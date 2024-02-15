@@ -29,3 +29,8 @@
 
 
 ### **8 Feb 2024 1300h**
+
+### **15 Feb 2024 1300h**
+**Meeting Minutes**
+1. Updated milestone given the delay in sensor development 
+2. Discussed and refined social media strategy
