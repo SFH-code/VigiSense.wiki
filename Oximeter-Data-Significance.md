@@ -3,17 +3,17 @@ This page is dedicated to the oximeter (MAX30102) data and its indications.
 # Blood Oxygen Levels and Cognitive Function
 
 ## Safe and Dangerous Thresholds:
-* SpO2 (Pulse Oximetry):
-* * Safe range: 92% - 98%.
-* * Below 92%: Seek medical advice.
-* * Below 88%: Requires urgent medical attention.
+### SpO2 (Pulse Oximetry):
+* Safe range: 92% - 98%.
+* Below 92%: Seek medical advice.
+* Below 88%: Requires urgent medical attention.
 
-* PaO2 (Arterial Blood Gas):
-* * Safe range: 80 - 100 mmHg
+### PaO2 (Arterial Blood Gas):
+* Safe range: 80 - 100 mmHg
 
 ## Benefits of Optimal Oxygen Levels:
-* Improved Cognitive Function: 
-* * Studies suggest that increased oxygen levels can enhance cognitive performance, motor learning, and alleviate stress-induced performance declines.
+### Improved Cognitive Function: 
+* Studies suggest that increased oxygen levels can enhance cognitive performance, motor learning, and alleviate stress-induced performance declines.
 
 ## Key Takeaways
 * Maintaining blood oxygen levels within the safe range is essential for both cognitive function and overall health.
