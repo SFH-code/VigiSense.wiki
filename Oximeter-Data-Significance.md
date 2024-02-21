@@ -3,7 +3,7 @@ This page is dedicated to the oximeter (MAX30102) data and its indications.
 # Blood Oxygen Levels and Cognitive Function
 
 ## Safe and Dangerous Thresholds:
-### SpO2 (Pulse Oximetry):
+### SpO2 (Oxygen Concentration):
 * 92% - 98%: Safe range.
 * Below 92%: Seek medical advice.
 * Below 88%: Requires urgent medical attention.
