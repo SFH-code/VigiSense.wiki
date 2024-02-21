@@ -4,11 +4,11 @@ This page is dedicated to the oximeter (MAX30102) data and its indications.
 
 ## Safe and Dangerous Thresholds:
 ### SpO2 (Pulse Oximetry):
-* Safe range: 92% - 98%.
+* 92% - 98%: Safe range.
 * Below 92%: Seek medical advice.
 * Below 88%: Requires urgent medical attention.
 
-### PaO2 (Arterial Blood Gas):
+### PaO2 (Oxygen Partial Pressure):
 * Safe range: 80 - 100 mmHg
 
 ## Benefits of Optimal Oxygen Levels:
