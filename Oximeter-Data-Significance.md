@@ -1,24 +1,26 @@
 This page is dedicated to the oximeter (MAX30102) data and its indications.
 
-Blood Oxygen Levels and Cognitive Function
+# Blood Oxygen Levels and Cognitive Function
 
-Safe and Dangerous Thresholds:
-•	SpO2 (Pulse Oximetry):
-o	Safe range: 92% - 98%.
-o	Below 92%: Seek medical advice.
-o	Below 88%: Requires urgent medical attention.
-•	PaO2 (Arterial Blood Gas):
-o	Safe range: 80 - 100 mmHg
+## Safe and Dangerous Thresholds:
+* SpO2 (Pulse Oximetry):
+* * Safe range: 92% - 98%.
+* * Below 92%: Seek medical advice.
+* * Below 88%: Requires urgent medical attention.
 
-Benefits of Optimal Oxygen Levels:
-•	Improved Cognitive Function: 
-o	Studies suggest that increased oxygen levels can enhance cognitive performance, motor learning, and alleviate stress-induced performance declines.
+* PaO2 (Arterial Blood Gas):
+* * Safe range: 80 - 100 mmHg
 
-Key Takeaways
-•	Maintaining blood oxygen levels within the safe range is essential for both cognitive function and overall health.
-•	Monitoring blood oxygen levels can be important for proactive early detection of decreased cognitive abilities that may lead to workplace accidents.
+## Benefits of Optimal Oxygen Levels:
+* Improved Cognitive Function: 
+* * Studies suggest that increased oxygen levels can enhance cognitive performance, motor learning, and alleviate stress-induced performance declines.
 
-References:
+## Key Takeaways
+* Maintaining blood oxygen levels within the safe range is essential for both cognitive function and overall health.
+* Monitoring blood oxygen levels can be important for proactive early detection of decreased cognitive abilities that may lead to workplace accidents.
+
+## References:
+
 1.	Nitzan M, Romem A, Koppel R. Pulse oximetry: fundamentals and technology update. Med Devices (Auckl). 2014;7:231-239. Published 2014 Jul 8. doi:10.2147/MDER.S47319
 2.	Chung SC, Iwaki S, Tack GR, Yi JH, You JH, Kwon JH. Effect of 30% oxygen administration on verbal cognitive performance, blood oxygen saturation and heart rate. Appl Psychophysiol Biofeedback. 2006 Dec;31(4):281-93. doi: 10.1007/s10484-006-9023-5. PMID: 17053947.
 3.	Kim HJ, Park HK, Lim DW, et al. Effects of oxygen concentration and flow rate on cognitive ability and physiological responses in the elderly. Neural Regen Res. 2013;8(3):264-269. doi:10.3969/j.issn.1673-5374.2013.03.009
