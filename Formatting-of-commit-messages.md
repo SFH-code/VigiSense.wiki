@@ -27,4 +27,20 @@ For example:
 
     [Functionality] Added sensor system implementation for an oximeter. Fixed #12, Fixed #13
 - this commit would automatically close issues 12 and 13. 
-    
+
+## Branches
+Before committing: you can check the branch you are on using:
+
+    git branch -v -a
+
+![image](https://github.com/2468513H/VigiSense/assets/77401199/bd9c97c1-0cab-4597-bc9d-22b66fd00fbc)
+
+The branch is highlighted in green. 
+
+To go to the branch you want to commit and push to, just:
+
+    git checkout [Branch Name]
+
+You can then follow the pull, add, commit and push steps mentioned above.
+
+
