@@ -42,6 +42,9 @@ Here is a list of our main social media channels!
 ### Industry based post 2  (2/13/2024)
 * Begin establishing credibility through organizing industry knowledge.
 
+### Industry Based post 3 (2/27/2024)
+* Highlight a conventional safety system.
+
 # Social Media Progress and Posts - Instagram
 
 ## Purpose
@@ -87,4 +90,7 @@ Here is a list of our main social media channels!
 
 ### Industry based post 2 (02/12/2024)
 * Begin establishing credibility through organizing industry knowledge.
+
+### Industry based post 3 (02/27/2024)
+* Highlight a conventional safety system.
 
