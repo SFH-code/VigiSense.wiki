@@ -26,3 +26,17 @@ This page is dedicated to the oximeter (MAX30102) data and its indications.
 3.	Kim HJ, Park HK, Lim DW, et al. Effects of oxygen concentration and flow rate on cognitive ability and physiological responses in the elderly. Neural Regen Res. 2013;8(3):264-269. doi:10.3969/j.issn.1673-5374.2013.03.009
 4.	Wang Z, Spielmann G, Johannsen N, Greenway F, Irving BA, Dalecki M. Boost your brain: a simple 100% normobaric oxygen treatment improves human motor learning processes. Front Neurosci. 2023 Jul 11;17:1175649. doi: 10.3389/fnins.2023.1175649. PMID: 37496738; PMCID: PMC10366362.
 5.	Professional, C. C. M. (n.d.). Blood Oxygen Level. Cleveland Clinic. https://my.clevelandclinic.org/health/diagnostics/22447-blood-oxygen-level. Date accessed 21/02/2024
+
+
+# MAX30102 Functioning
+
+Here are the main features of the sensor and how they are used to measure the oxygen concentration level
+
+References:
+
+[max3010x-ev-kits-recommended-configurations-and-operating-profiles.pdf](https://github.com/2468513H/VigiSense/files/14432156/max3010x-ev-kits-recommended-configurations-and-operating-profiles.pdf)
+
+[MAX30102.pdf](https://github.com/2468513H/VigiSense/files/14432157/MAX30102.pdf)
+
+[signaltonoise-ratio-as-a-quantitative-measure-for-optical-biosensors.pdf](https://github.com/2468513H/VigiSense/files/14432159/signaltonoise-ratio-as-a-quantitative-measure-for-optical-biosensors.pdf)
+
