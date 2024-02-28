@@ -4,17 +4,19 @@ This page is dedicated to highlight the significance of heart rate measurement o
 
 * Normal heart rate is between 60-100 beats per minute (bpm).
 
-# Tachyacardia - Elevated Heart Rate
-
+# Elevated Heart Rate
+##  Tachyacardia
 * Tachyacardia occurs when the heart rate is above 100 bmp at rest.
 
-# Bradycardia - Lowered Heart Rate
+## Exercise
+* During exercise it is normal for the heart rate to increase, however there is a range beyond which it would become dangerous. Even during exercise, the heart rate should not increase beyond 50%-70% of the resting heart rate.
+
+# Lowered Heart Rate
+
+## Bradycardia
 
 * Bradycardia occurs when the heart rate is below 60bpm at rest.
 
-# Exercise - Elevated Heart Rate
-
-* During exercise it is normal for the heart rate to increase, however there is a range beyond which it would become dangerous. Even during exercise, the heart rate should not increase beyond 50%-70% of the resting heart rate.
 
 # References
 
