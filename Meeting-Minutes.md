@@ -34,3 +34,12 @@
 **Meeting Minutes**
 1. Updated milestone given the delay in sensor development 
 2. Discussed and refined social media strategy
+
+### **07 March 2024 1500h**
+
+1. Sean and Yazan will work on including the heart rate and SpO2 measurement and processing functions to the sensor.cpp
+
+2. Tongjun will look into modifying the PCB design he found to include another fan for the power chip heating effect ( as the power board will be stacked on the Rpi). The aim is to ensure long term usability and continuous measurement ability. He will also look into extracting lines for the MAX30102 sensor on the board.
+
+3. The MVP milestone has been set for two weeks from now.
+
