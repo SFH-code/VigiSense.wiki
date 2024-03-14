@@ -5,6 +5,7 @@ This page is dedicated to highlight the significance of heart rate measurement o
 * Normal heart rate is between 60-100 beats per minute (bpm).
 
 # Elevated Heart Rate
+* Any condition which brings the heartbeat beyond 120-140 bpm is considered dangerous and requires immediate doctors intervention
 ##  Tachyacardia
 * Tachyacardia occurs when the heart rate is above 100 bmp at rest.
 
