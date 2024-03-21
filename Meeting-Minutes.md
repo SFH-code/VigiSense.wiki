@@ -43,3 +43,25 @@
 
 3. The MVP milestone has been set for two weeks from now.
 
+### **14 March 2024 1500h**
+
+1. Yu Kit will refine the peak detection algorithm
+
+2. Tongjun will get the PCB printed
+
+3. Sean will refactor the code structure for more modularity
+
+4. Yazan will look into unit tests for upcoming features
+
+3. The MVP milestone has been set for two weeks from now.
+
+### **20 March 2024 1100h**
+
+1. Yu kit will setup unit testing
+
+2. Tongjun will work on the charging system
+
+3. Sean will introduce the diagnosis feature
+
+4. Yazan will setup a github page 
+
