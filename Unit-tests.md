@@ -24,3 +24,17 @@ Assuming you want to test the functionality of alerting another user using fastd
 ![image](https://github.com/2468513H/VigiSense/assets/77401199/a773dd88-9672-476a-aa2c-2ff2a21013c8)
 
 _**Check out the source code for how diagnosisInterface derived classes (such as `SPO2 Tracker`) are called for a better understanding of code architecture. It uses threads to call functions such as `getSPO2()` that are defined in either `sensor` or `sensorTest`.**_
+
+## Peak Detection Unit Testing:
+
+Following the procedure outlined above, one of the most critical functions for the operation of this system is that which detects peaks and troughs in the measured data to indicate heart beats. 
+
+![image](https://github.com/2468513H/VigiSense/assets/104770789/de003f4f-6333-4e6d-b520-5f26f2b80788)
+
+In order to isolate the function for unit testing, there needs to be a replacement for the variable called "irLastValue". All other variables are called from within the function definition itself. "irLastValue" was replaced with "testData" which is the output of a custom made function called setdata() that generates the data points from a sine wave function. Another function called getdata() is also defined that simply returns the vector of testData. All these functions were defined in the sensorTest file.
+
+A testing suite was created with two test cases. One which is a success case in which the peakdetect() function is given a sine wave and another case which is a success case in which the function is given a flat signal.
+
+![image](https://github.com/2468513H/VigiSense/assets/104770789/64ed52b5-c927-4020-bfa8-ab6ff969c9f8)
+![image](https://github.com/2468513H/VigiSense/assets/104770789/0dbfe15f-b48e-42bc-bbae-5a0aa54058a5)
+
