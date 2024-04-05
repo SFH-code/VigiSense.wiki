@@ -31,7 +31,13 @@ Following the procedure outlined above, one of the most critical functions for t
 
 ![image](https://github.com/2468513H/VigiSense/assets/104770789/de003f4f-6333-4e6d-b520-5f26f2b80788)
 
-In order to isolate the function for unit testing, there needs to be a replacement for the variable called "irLastValue". All other variables are called from within the function definition itself. "irLastValue" was replaced with "testData" which is the output of a custom made function called setdata() that generates the data points from a sine wave function. Another function called getdata() is also defined that simply returns the vector of testData. All these functions were defined in the sensorTest file.
+In order to isolate the function for unit testing, there needs to be a replacement for the variable called "irLastValue". All other variables are called from within the function definition itself. "irLastValue" was replaced with "testData" which is the output of a custom made function called setdata() that generates the data points from a sine wave function. 
+![image](https://github.com/2468513H/VigiSense/assets/104770789/4a467b33-9182-4c2a-9651-328eb2aea095)
+
+
+Another function called getdata() is also defined that simply returns the vector of "testData". All these functions were defined in the "sensorTest.cpp".
+![image](https://github.com/2468513H/VigiSense/assets/104770789/9eca68f0-6da2-4bf7-9f4f-976ebbaec739)
+
 
 A testing suite was created with two test cases. One which is a success case in which the peakdetect() function is given a sine wave and another case which is a success case in which the function is given a flat signal.
 
