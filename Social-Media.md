@@ -45,6 +45,16 @@ Here is a list of our main social media channels!
 ### Industry Based post 3 (2/27/2024)
 * Highlight a conventional safety system.
 
+### Engagement Based post 4 (3/7/2024)
+* Ask a question that would elicit engagement from the target viewers. Those are new business owners that want to familiarise themselves with safety systems.
+
+### Introducing VigiSense post 5 (3/18/2024)
+* Sneak peak into what VigiSense offers.
+
+### VigiSense pre-release post 6 (3/21/2024)
+* Description of what the pre-release provides.
+
+
 # Social Media Progress and Posts - Instagram
 
 ## Purpose
@@ -93,4 +103,16 @@ Here is a list of our main social media channels!
 
 ### Industry based post 3 (02/27/2024)
 * Highlight a conventional safety system.
+
+### Industry based post 4 (03/06/2024)
+* Highlight a conventional safety system.
+
+### Introduce VigiSense pre-release post 5 (03/20/2024)
+* Highlight a conventional safety system.
+
+### VigiSense Team pre-introduction post 6 (03/22/2024)
+* Highlight a conventional safety system.
+
+
+
 
