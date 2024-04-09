@@ -65,3 +65,16 @@
 
 4. Yazan will setup a github page 
 
+### **27 March 2024 1100h**
+
+Recording of content for the webpage.
+Testing the sensor measurements.
+Discussion of hash table introduction
+
+### **3 April 2024 1100h**
+
+Carry out latency tests.
+Update wiki with all new additional features.
+Refine system functionality.
+
+
