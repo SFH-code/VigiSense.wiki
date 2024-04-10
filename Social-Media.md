@@ -2,6 +2,20 @@ Here is a list of our main social media channels!
 1. Instagram : @VigiSense1
 2. LinkedIn :  https://www.linkedin.com/company/101812329/
 
+# Analytics:
+
+## LinkedIn Page Analytics
+
+The LinkedIn page garnered **601 ** organic impressions. There was significant traffic with the later posts that were aimed at engaging the interest of people concerned with workplace safety. The strategy of establishing industry knowledge proved successful as several posts had wide reach. This shows that there is interest in gaining more knowledge about the best safety systems available. 
+
+This graph shows the number of impressions throughout the project timeline. This is to both demonstrate the consistent activity on socials as well as the constant engagement maintained through the posts.
+
+![image](https://github.com/2468513H/VigiSense/assets/104770789/63fc1943-e4e9-4160-b881-9ea4a36d101d)
+
+A more detailed insight into the performance of the page can be found below:
+
+[vigisense11_content_1712784514589.xls](https://github.com/2468513H/VigiSense/files/14937964/vigisense11_content_1712784514589.xls)
+
 # Social Media Progress and Posts - LinkedIn
 
 ## Purpose
