@@ -17,6 +17,11 @@ This page is dedicated to highlight the significance of heart rate measurement o
 ## Bradycardia
 
 * Bradycardia occurs when the heart rate is below 60bpm at rest.
+* This heart rate is also commonly observed in individuals who have fallen asleep
+* it is not uncommon for very healthy individuals such as athletes to have heart rates in the range of 40-60 bpm but this is not expected among the average populace and heart rates below 50bpm although possible are rare even for athletes.
+* This lowered heart rate can be a sign of potential health issues when observed outside of these other circumstances
+* a heart rate below 40 bpm is considered dangerously low
+
 
 
 # References
@@ -24,3 +29,4 @@ This page is dedicated to highlight the significance of heart rate measurement o
 1. https://www.bhf.org.uk/informationsupport/how-a-healthy-heart-works/your-heart-rate#NORM, date accessed  28/02/2024
 2. https://my.clevelandclinic.org/health/diseases/22108-tachycardia, date accessed  28/02/2024
 3. https://www.mayoclinic.org/diseases-conditions/tachycardia/symptoms-causes/syc-20355127, date accessed  28/02/2024
+4. https://www.goodrx.com/health-topic/heart/when-to-worry-about-low-heart-rate
