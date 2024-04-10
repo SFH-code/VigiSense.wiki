@@ -6,7 +6,7 @@ Here is a list of our main social media channels!
 
 ## LinkedIn Page Analytics
 
-The LinkedIn page garnered **601 ** organic impressions. There was significant traffic with the later posts that were aimed at engaging the interest of people concerned with workplace safety. The strategy of establishing industry knowledge proved successful as several posts had wide reach. This shows that there is interest in gaining more knowledge about the best safety systems available. 
+The LinkedIn page garnered 609 organic impressions. There was significant traffic with the later posts that were aimed at engaging the interest of people concerned with workplace safety. The strategy of establishing industry knowledge proved successful as several posts had wide reach. This shows that there is interest in gaining more knowledge about the best safety systems available. 
 
 This graph shows the number of impressions throughout the project timeline. This is to both demonstrate the consistent activity on socials as well as the constant engagement maintained through the posts.
 
