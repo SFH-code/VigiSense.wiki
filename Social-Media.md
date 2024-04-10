@@ -108,10 +108,11 @@ Here is a list of our main social media channels!
 * Highlight a conventional safety system.
 
 ### Introduce VigiSense pre-release post 5 (03/20/2024)
-* Highlight a conventional safety system.
+* Introduce the minimum viable product and its features.
 
 ### VigiSense Team pre-introduction post 6 (03/22/2024)
-* Highlight a conventional safety system.
+* Familiarise the audience with team members.
+
 
 
 
