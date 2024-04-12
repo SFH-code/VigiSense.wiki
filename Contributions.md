@@ -4,7 +4,7 @@ Yazan Haidar:
 
 1. Management of LinkedIn and Instagram accounts (Weekly posts and regular updates). Created a dedicated webpage intended for advertising. 
 2. Library integration/Encapsulation of the MAX30102 sensor functions.
-3. Unit Testing for critical value detection and algorithm of heart beat detection.
+3. Unit Testing for critical value detection, symptom range comparison and algorithm of heart beat detection.
 4. Medical background research into the physiological parameters that will indicate safety concerns. Identification of the raw data to bio signal conversion.
 5. CAD design and 3D printing of device components.
 
