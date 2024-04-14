@@ -1,4 +1,12 @@
-Unit tests can be found on the [Unit-Tests](https://github.com/2468513H/VigiSense/tree/Unit-Tests) branch.
+# Symptom Check Unit Tests
+
+Unit tests were set up for the determination of symptoms based on the biosignal values. There are two unit test modules, one for the heart rate and one for the blood oxygen levels.
+
+The aim of these unit tests is to confirm the validity of the added feature that is able to read and compare the detected biosignal values and compare those with a predefined symptom list.
+
+Unit tests were developed on the [Unit-Tests](https://github.com/2468513H/VigiSense/tree/Unit-Tests) branch and can be found on the main branch as well.
+
+# Steps taken to set the unit tests
 
 To add a new unit test, you would need to figure out what function to test and which file the function resides in. This backhanded way uses derived and related classes to test is because classes rely on sensor values that come in intervals based on the interrupts. This means that functions are encapsulated in a process that separates the conversion of raw infrared and red intensity values to oxygen level and heart rate values. 
 
@@ -25,8 +33,4 @@ Assuming you want to test the functionality of alerting another user using fastd
 
 _**Check out the source code for how diagnosisInterface derived classes (such as `SPO2 Tracker`) are called for a better understanding of code architecture. It uses threads to call functions such as `getSPO2()` that are defined in either `sensor` or `sensorTest`.**_
 
-# Symptom Check Unit Tests
 
-Unit tests were set up for the determination of symptoms based on the biosignal values. There are two unit test modules, one for the heart rate and one for the blood oxygen levels.
-
-The aim of these unit tests is to confirm the validity of the added feature that is able to read and compare the detected biosignal values and compare those with a predefined symptom list.
