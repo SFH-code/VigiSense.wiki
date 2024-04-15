@@ -18,3 +18,11 @@ and register status.
 5. Made CMake files
 6. Tried different ways of implementing reading raw value from sensor: batch and continuous. Based on ways other people implemented HR and SPO2 calculation (Garett Luu and Sparkfun).
 7. Designed system using inheritance to kickstart unit testing. 
+
+Sean Hubbard:
+
+1. Researched into the usage of Hash table for the creation of a complex diagnosis
+2. Research into ranges of values for which symptoms likely
+3. Handling branch merging
+4. Refactoring of peak detection
+5. Designed and developed symptoms and diagnosis functionality
