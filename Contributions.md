@@ -4,7 +4,7 @@
 2. Library integration/Encapsulation of the MAX30102 sensor functions.
 3. Unit Testing for critical value detection and symptom range comparison.
 4. Medical background research into the physiological parameters that will indicate safety concerns. Identification of the raw data to bio signal conversion.
-5. CAD design and 3D printing of device components.
+5. **CAD design and 3D printing of device components.**
 6. Non-specific general code debug and refactoring.
 
 ### **Yu Kit, Foo:**
